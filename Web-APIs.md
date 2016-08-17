@@ -1,7 +1,7 @@
 ### /shutdown
 * Shut down MiddRides server completely
 * Method: POST
-* Parameters:
+* Parameters (x-www-form-urlencoded):
     - `password`: Admin password for MiddRides server, ask [Peter Wang](http://tpeterw.github.io) (taow@middlebury.edu) for more information
 * Response:
     - `error` - `String`: error if any
@@ -10,7 +10,7 @@
 ### /turnon
 * Turn MiddRides server on
 * Method: POST
-* Parameters:
+* Parameters (x-www-form-urlencoded):
     - `password`: Admin password for MiddRides server
 * Response:
     - `error` - `String`: error if any
@@ -28,3 +28,11 @@
 * Parameters:
     - `password`: Admin password for MiddRides server
 * Response: [HTML]
+
+### /arrive
+* Tell server to send fcm messages to all users waiting at certain stop
+* Method: POST
+* Parameters (json):
+    - `stopId`: MongoDB formatted objectId for the stop to be notified
+* Response:
+    `error`?: error if any (optional)
