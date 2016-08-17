@@ -1,0 +1,44 @@
+### /login
+* Validates and logs user in
+* Method: POST
+* Parameters (x-www-form-urlencoded):
+    - `email`: user email
+    - `password`: user password (encoded)
+* Response:
+    - `error` - `String`: error if any
+    - `user`
+        + `email` - `String`: user email
+        + `verified` - `boolean`: whether the user has verified his/her email
+
+### /register
+* Registers user
+* Method: POST
+* Parameters (x-www-form-urlencoded):
+    - `email`: user email
+    - `password`: user password (encoded)
+* Response:
+    - `error` - `String`: error if any
+    - `user`
+        + `email` - `String`: user email
+        + `verified` - `boolean`: whether the user has verified his/her email
+
+### /sync
+* Synchronize local user with server
+* Method: GET
+* Parameters:
+    - `email`: user email
+    - `password`: user password (encoded)
+* Response:
+    - `error` - `String` (optional): error if any
+    - `email` - `String`: user email
+    - `verified` - `boolean`: whether user is verified
+
+### /changepwd
+* Change password
+* Method: POST
+* Parameters (x-www-form-urlencoded):
+    - `email`: user email
+    - `oldPassword`: old password
+    - `newPassword`: new password
+* Response:
+    - `error` - `String`: error if any, `null` means change password success
