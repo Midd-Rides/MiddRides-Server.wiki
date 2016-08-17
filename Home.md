@@ -4,3 +4,4 @@ MiddRides Server functions as an agent between the MiddRides dispatcher portal a
 
 * [Web APIs](Web-APIs)
 * [Mobile APIs](Mobile-APIs)
+* [Other APIs](Other-APIs)
