@@ -2,7 +2,7 @@
 * Shut down MiddRides server completely
 * Method: POST
 * Parameters (x-www-form-urlencoded):
-    - `password`: Admin password for MiddRides server, ask [Peter Wang](http://tpeterw.github.io) (taow@middlebury.edu) for more information
+    - `password`: admin password for MiddRides server, ask [Peter Wang](http://tpeterw.github.io) (taow@middlebury.edu) for more information
 * Response:
     - `error` - `String`: error if any
     - `status` - `boolean`: server running status, `false` if shutdown success
@@ -11,7 +11,7 @@
 * Turn MiddRides server on
 * Method: POST
 * Parameters (x-www-form-urlencoded):
-    - `password`: Admin password for MiddRides server
+    - `password`: admin password for MiddRides server
 * Response:
     - `error` - `String`: error if any
     - `status` - `boolean`: server running status, `true` if turn-on success
@@ -26,7 +26,7 @@
 * Enter dispatcher home page, with all the stops and live information
 * Method: GET
 * Parameters:
-    - `password`: Admin password for MiddRides server
+    - `password`: admin password for MiddRides server
 * Response: [HTML]
 
 ### /arrive
@@ -35,4 +35,14 @@
 * Parameters (json):
     - `stopId`: MongoDB formatted objectId for the stop to be notified
 * Response:
-    `error`?: error if any (optional)
+    - `error` - `String` (optional): error if any
+
+### /update
+* Replace old stops in database with new ones
+* Method: POST
+* Parameters (x-www-form-urlencoded):
+    - `password`: admin password for MiddRides server
+    - `[{ $stopName: $_id }, ...]`
+* Response:
+    - `error` - `String` : error if any
+    - `inserted` - `Number`: number of stops inserted into database
