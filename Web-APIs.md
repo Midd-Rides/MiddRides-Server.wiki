@@ -46,3 +46,10 @@
 * Response:
     - `error` - `String` : error if any
     - `inserted` - `Number`: number of stops inserted into database
+
+### /getwaiting
+* Get number of people waiting at each stops
+* Method: GET
+* Parameters: N/A (So I decided that this API should be open for any creepy stalker to use)
+* Response:
+    - `[{ $stopId: $_id, numWaiting: x }, ...]`
