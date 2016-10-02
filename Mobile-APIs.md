@@ -55,7 +55,8 @@
 ### /stops
 * Synchronize local version of stops with server's
 * Method: GET
-* Parameters: N/A
+* Parameters:
+    - `lastUpdated`: last updated time in milliseconds
 * Response:
     - `[{ name: $stopName, stopId: $stopID }, ...]`
 
